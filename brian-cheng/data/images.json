@@ -1,0 +1,362 @@
+{
+"medusa": {
+"b": "assets/img/medusa",
+"w": 1672,
+"h": 941
+},
+"cerberus": {
+"b": "assets/img/cerberus",
+"w": 1536,
+"h": 1024
+},
+"tools": {
+"b": "assets/img/tools",
+"w": 2200,
+"h": 1238
+},
+"bed-swap": {
+"b": "assets/img/bed-swap",
+"w": 2200,
+"h": 1420
+},
+"heads": {
+"b": "assets/img/heads",
+"w": 2200,
+"h": 1238
+},
+"doors": {
+"b": "assets/img/doors",
+"w": 900,
+"h": 506
+},
+"own-inside": {
+"b": "assets/img/own-inside",
+"w": 2200,
+"h": 1654
+},
+"own-infill": {
+"b": "assets/img/own-infill",
+"w": 1920,
+"h": 1080
+},
+"own-bead": {
+"b": "assets/img/own-bead",
+"w": 2200,
+"h": 1654
+},
+"own-outdoor": {
+"b": "assets/img/own-outdoor",
+"w": 2200,
+"h": 1221
+},
+"apollo": {
+"b": "assets/img/apollo",
+"w": 1528,
+"h": 2200
+},
+"safety-cell": {
+"b": "assets/img/safety-cell",
+"w": 1467,
+"h": 2200
+},
+"milling-tool": {
+"b": "assets/img/milling-tool",
+"w": 1469,
+"h": 2200
+},
+"zivid": {
+"b": "assets/img/zivid",
+"w": 2200,
+"h": 1469
+},
+"nozzle-pe320": {
+"b": "assets/img/nozzle-pe320",
+"w": 1469,
+"h": 2200
+},
+"pe320": {
+"b": "assets/img/pe320",
+"w": 1860,
+"h": 2200
+},
+"cabinet": {
+"b": "assets/img/cabinet",
+"w": 861,
+"h": 1274
+},
+"dash": {
+"b": "assets/img/dash",
+"w": 1913,
+"h": 1000
+},
+"cams": {
+"b": "assets/img/cams",
+"w": 1720,
+"h": 914
+},
+"capture": {
+"b": "assets/img/capture",
+"w": 1887,
+"h": 1025
+},
+"align": {
+"b": "assets/img/align",
+"w": 1888,
+"h": 1021
+},
+"export": {
+"b": "assets/img/export",
+"w": 1917,
+"h": 1027
+},
+"transfer": {
+"b": "assets/img/transfer",
+"w": 1200,
+"h": 933
+},
+"home": {
+"b": "assets/img/home",
+"w": 1918,
+"h": 1021
+},
+"fleet-home": {
+"b": "assets/img/fleet-home",
+"w": 2000,
+"h": 1333
+},
+"fleet-map": {
+"b": "assets/img/fleet-map",
+"w": 2000,
+"h": 1333
+},
+"fleet-remote": {
+"b": "assets/img/fleet-remote",
+"w": 2000,
+"h": 1333
+},
+"fleet-people": {
+"b": "assets/img/fleet-people",
+"w": 2000,
+"h": 1333
+},
+"fleet-cams": {
+"b": "assets/img/fleet-cams",
+"w": 2000,
+"h": 1334
+},
+"fleet-files": {
+"b": "assets/img/fleet-files",
+"w": 2000,
+"h": 1334
+},
+"printer": {
+"b": "assets/img/printer",
+"w": 1467,
+"h": 2200
+},
+"extruder": {
+"b": "assets/img/extruder",
+"w": 1467,
+"h": 2200
+},
+"nozzle": {
+"b": "assets/img/nozzle",
+"w": 1467,
+"h": 2200
+},
+"cut": {
+"b": "assets/img/cut",
+"w": 2200,
+"h": 1191
+},
+"sketch-exploded": {
+"b": "assets/img/sketch-exploded",
+"w": 1375,
+"h": 1032
+},
+"sketch-front": {
+"b": "assets/img/sketch-front",
+"w": 654,
+"h": 516
+},
+"sketch-section": {
+"b": "assets/img/sketch-section",
+"w": 726,
+"h": 522
+},
+"housings": {
+"b": "assets/img/housings",
+"w": 1260,
+"h": 975
+},
+"glue-layer": {
+"b": "assets/img/glue-layer",
+"w": 681,
+"h": 384
+},
+"leg": {
+"b": "assets/img/leg",
+"w": 975,
+"h": 640
+},
+"slicer": {
+"b": "assets/img/slicer",
+"w": 1116,
+"h": 731
+},
+"section-cad": {
+"b": "assets/img/section-cad",
+"w": 599,
+"h": 880
+},
+"internals": {
+"b": "assets/img/internals",
+"w": 624,
+"h": 907
+},
+"arena": {
+"b": "assets/img/arena",
+"w": 616,
+"h": 553
+},
+"tracking": {
+"b": "assets/img/tracking",
+"w": 479,
+"h": 457
+},
+"car-open": {
+"b": "assets/img/car-open",
+"w": 913,
+"h": 1041
+},
+"car-side": {
+"b": "assets/img/car-side",
+"w": 953,
+"h": 404
+},
+"driver": {
+"b": "assets/img/driver",
+"w": 587,
+"h": 363
+},
+"nailer": {
+"b": "assets/img/nailer",
+"w": 1499,
+"h": 919
+},
+"battery-sketch": {
+"b": "assets/img/battery-sketch",
+"w": 1446,
+"h": 1019
+},
+"battery-drawing": {
+"b": "assets/img/battery-drawing",
+"w": 1189,
+"h": 829
+},
+"battery-feeder": {
+"b": "assets/img/battery-feeder",
+"w": 709,
+"h": 392
+},
+"kwc-night": {
+"b": "assets/img/kwc-night",
+"w": 1920,
+"h": 1080
+},
+"kwc-roofs": {
+"b": "assets/img/kwc-roofs",
+"w": 1920,
+"h": 1080
+},
+"kwc-front": {
+"b": "assets/img/kwc-front",
+"w": 1920,
+"h": 1080
+},
+"kwc-plane": {
+"b": "assets/img/kwc-plane",
+"w": 1920,
+"h": 1080
+},
+"kwc-alley": {
+"b": "assets/img/kwc-alley",
+"w": 1920,
+"h": 1080
+},
+"kwc-ui": {
+"b": "assets/img/kwc-ui",
+"w": 1920,
+"h": 1080
+},
+"yt-walk": {
+"b": "assets/img/yt-walk",
+"w": 900,
+"h": 633
+},
+"yt-ep6": {
+"b": "assets/img/yt-ep6",
+"w": 900,
+"h": 506
+},
+"yt-ep4": {
+"b": "assets/img/yt-ep4",
+"w": 900,
+"h": 506
+},
+"yt-ep5": {
+"b": "assets/img/yt-ep5",
+"w": 900,
+"h": 506
+},
+"yt-meet": {
+"b": "assets/img/yt-meet",
+"w": 900,
+"h": 506
+},
+"yt-formnext": {
+"b": "assets/img/yt-formnext",
+"w": 900,
+"h": 506
+},
+"yt-king": {
+"b": "assets/img/yt-king",
+"w": 480,
+"h": 270
+},
+"yt-apollo": {
+"b": "assets/img/yt-apollo",
+"w": 900,
+"h": 506
+},
+"yt-life": {
+"b": "assets/img/yt-life",
+"w": 900,
+"h": 506
+},
+"yt-sheffield": {
+"b": "assets/img/yt-sheffield",
+"w": 400,
+"h": 720
+},
+"yt-fleet": {
+"b": "assets/img/yt-fleet",
+"w": 400,
+"h": 576
+},
+"yt-slicer": {
+"b": "assets/img/yt-slicer",
+"w": 400,
+"h": 576
+},
+"yt-presets": {
+"b": "assets/img/yt-presets",
+"w": 400,
+"h": 576
+},
+"yt-start": {
+"b": "assets/img/yt-start",
+"w": 400,
+"h": 576
+}
+}
