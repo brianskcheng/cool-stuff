@@ -11,10 +11,13 @@
   <meta property="og:image" content="https://brianskcheng.github.io/cool-stuff/brian-cheng/assets/table/view-cover.webp">
   <meta name="theme-color" content="#0a0d10">
   <link rel="preload" href="assets/fonts/barlow-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/table/view-cover-tall.webp" media="(max-width: 760px)">
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/table/view-cover.webp" media="(min-width: 761px)">
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="app.js"></script>
   <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}</script>
 </head>
-<body class="home">
+<body class="home on-table">
 
   <a class="skip" href="#projects">Skip to content</a>
   <nav class="nav" aria-label="Main">
@@ -31,15 +34,15 @@
 
   <main class="page-main" id="v-home">
     <section class="hero">
-      <!-- A photograph for the opening, then one per project -->
+      
       <div class="table" id="table">
         <div class="table__under" id="table-under" aria-hidden="true"></div>
-        <div class="table__view" id="table-view" aria-hidden="true"></div>
+        <div class="table__view" id="table-view" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="assets/table/view-cover-tall.webp"><img id="first" class="is-on" src="assets/table/view-cover.webp" alt="" fetchpriority="high"></picture></div>
         <div class="table__stage" id="table-stage"></div>
         <button type="button" class="arrow arrow--prev" data-step="-1" aria-label="Previous project"></button>
         <button type="button" class="arrow arrow--next" data-step="1" aria-label="Next project"></button>
         <div class="container opening__line">
-          <p><a id="opening-title" href="#projects">Brian Cheng</a> <span id="opening-place"></span></p>
+          <p><a id="opening-title" href="#projects">Brian Cheng</a> <span id="opening-place"><b>Mechatronics Engineer</b>Taking teams from Zero to Production on large-format robotic 3D printers<br>Controls · Automation</span></p>
           <div class="steps" id="opening-steps" role="group" aria-label="Choose a project"></div>
           <button type="button" id="opening-pause">Pause</button>
         </div>
@@ -83,9 +86,6 @@
   </main>
 
   <footer class="footer container"><div class="footer__inner"><p class="footer__practices">Medusa, Cerberus, Epicurus, Apollo, Zeus, PE320 and Fleet are products of Rapid Fusion, which owns the pictures and videos marked with its name. This is a personal site.</p><div class="footer__contact"><a href="mailto:brianskcheng@gmail.com">brianskcheng@gmail.com</a><a href="https://www.linkedin.com/in/brianskcheng/" target="_blank" rel="noopener">LinkedIn</a><span style="padding-block:6px">Brian Cheng &copy; 2026</span></div></div></footer>
-
-  <script src="js/views.js"></script>
-  <script src="js/main.js"></script>
   <div id="end"></div>
   <script>
     // Dark unless someone chooses light
