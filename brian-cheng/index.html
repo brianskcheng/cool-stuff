@@ -1,120 +1,12 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brian Cheng</title>
-  <meta name="claude:search" content="Portfolio of Brian Cheng, mechatronics engineer at Rapid Fusion. Dark by default. Seven project pages told in chapters: Medusa and Cerberus, Apollo and Zeus, Installations and Training, Fleet and the Knowledge Centre, Lei Moon Jar, the Gluestruder and four interactive experiments, plus his public videos and podcasts, About and Contact.">
-  <meta name="description" content="Brian Cheng, mechatronics engineer. Large 3D printers, the software that runs them, and robots that print and mill.">
-  <meta property="og:title" content="Brian Cheng, mechatronics engineer">
-  <meta property="og:description" content="Taking teams from Zero to Production on large-format robotic 3D printers.">
-  <meta property="og:image" content="https://brianskcheng.github.io/cool-stuff/brian-cheng/assets/table/view-cover.webp">
-  <meta name="theme-color" content="#0a0d10">
-  <link rel="preload" href="assets/fonts/barlow-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/table/view-cover-tall.webp" media="(max-width: 760px)">
-  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/table/view-cover.webp" media="(min-width: 761px)">
-  <link rel="stylesheet" href="css/style.css">
-  <script defer src="app.js"></script>
-  <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}</script>
+  <link rel="canonical" href="https://brianskcheng.github.io/brian-cheng-portfolio/">
+  <script>location.replace('https://brianskcheng.github.io/brian-cheng-portfolio/' + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://brianskcheng.github.io/brian-cheng-portfolio/"></noscript>
 </head>
-<body class="home on-table">
-
-  <a class="skip" href="#projects">Skip to content</a>
-  <nav class="nav" aria-label="Main">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo">Brian Cheng</a>
-      <div class="nav__links">
-        <a href="index.html" class="active" aria-current="page">Projects</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-        <button type="button" class="theme" id="theme" aria-label="Use the light theme" title="Light or dark"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg></button>
-      </div>
-    </div>
-  </nav>
-
-  <main class="page-main" id="v-home">
-    <section class="hero">
-      
-      <div class="table" id="table">
-        <div class="table__under" id="table-under" aria-hidden="true"></div>
-        <div class="table__view" id="table-view" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="assets/table/view-cover-tall.webp"><img id="first" class="is-on" src="assets/table/view-cover.webp" alt="" fetchpriority="high"></picture></div>
-        <div class="table__stage" id="table-stage"></div>
-        <button type="button" class="arrow arrow--prev" data-step="-1" aria-label="Previous project"></button>
-        <button type="button" class="arrow arrow--next" data-step="1" aria-label="Next project"></button>
-        <div class="container opening__line">
-          <p><a id="opening-title" href="#projects">Brian Cheng</a> <span id="opening-place"><b>Mechatronics Engineer</b>Taking teams from Zero to Production on large-format robotic 3D printers<br>Controls · Automation</span></p>
-          <div class="steps" id="opening-steps" role="group" aria-label="Choose a project"></div>
-          <button type="button" id="opening-pause">Pause</button>
-        </div>
-      </div>
-<section class="zero" id="zero" aria-label="Zero to Production, the story of Medusa in fifteen photos">
-  <div class="zero__stage">
-    <div class="zero__photos" aria-hidden="true"></div>
-    <div class="zero__line" aria-hidden="true"></div>
-    <div class="zero__shade" aria-hidden="true"></div>
-    <div class="zero__title"><h2>Zero to Production</h2><p>Scroll to build it</p></div>
-    <div class="container zero__words">
-      <div class="zero__when"><p class="zero__day">Day <b>1</b></p><p class="zero__date">14 February 2024</p></div>
-      <div class="zero__says"></div>
-      <div class="zero__end"><p>I designed the control systems, from prototype to production.</p><a href="#medusa-cerberus">See how we built it</a></div>
-    </div>
-    <div class="zero__bar" aria-hidden="true"><i></i></div>
-    <a class="zero__skip" href="#projects">Skip</a>
-  </div>
-</section>
-      <div class="container hero__text">
-        <h1 class="hero__title" id="site-title">Projects</h1>
-        <div class="hero__words">
-          <p class="hero__subtitle" id="site-subtitle">&nbsp;</p>
-          <p class="hero__tagline" id="site-tagline">&nbsp;</p>
-        </div>
-      </div>
-    </section>
-    <div class="home-parts"><div class="container"><nav class="chapters" id="home-bar" aria-label="Sections"></nav></div><section id="projects" class="chapter-part">
-      <div class="container">
-      <div class="views">
-        <span class="views__count" id="project-count">&nbsp;</span>
-        <div class="views__set" role="group" aria-label="View">
-          <button type="button" data-view="images" aria-pressed="true">Projects</button>
-          <button type="button" data-view="list" aria-pressed="false">List</button>
-        </div>
-      </div>
-      <div class="projects-grid" id="projects-grid" data-view="images"></div>
-      </div>
-    </section>
-    <section class="watch container" id="watch"><h2>Watch</h2><div id="films"></div></section></div>
-  </main>
-
-  <main class="page-main" id="v-project" hidden>
-    <article class="project-page" id="project-page"><div id="project-content"></div></article>
-  </main>
-  <main class="about-page page-main" id="v-about" hidden><div id="about-content"></div></main>
-  <main class="contact-page" id="v-contact" hidden>
-    <div class="contact-photo" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="assets/table/view-contact-tall.webp?v=9"><img src="assets/table/view-contact.webp?v=9" alt="" loading="lazy"></picture></div><div class="container contact-page__text">
-      <h1>Let’s talk</h1>
-      <div class="cta">
-        <p>Working on a machine, a robot, or the software behind one? Tell me about it.</p>
-        <div class="cta__row"><a class="cta__go" href="mailto:brianskcheng@gmail.com">Email me</a><a class="icon" href="https://www.linkedin.com/in/brianskcheng/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg width="26" height="26" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z"/></svg></a><a class="icon" href="https://github.com/brianskcheng" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg width="26" height="26" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></svg></a></div>
-        <p class="cta__mail"><a href="mailto:brianskcheng@gmail.com">brianskcheng@gmail.com</a><button type="button" data-copy="brianskcheng@gmail.com" aria-label="Copy email address" title="Copy email address"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><g class="copy__sheets"><rect x="8.5" y="8.5" width="11" height="11" rx="1"/><path d="M15.5 8.5v-4h-11v11h4"/></g><path class="copy__tick" d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></p>
-      </div>
-    </div>
-  </main>
-
-  <footer class="footer container"><div class="footer__inner"><p class="footer__practices">Medusa, Cerberus, Epicurus, Apollo, Zeus, PE320 and Fleet are products of Rapid Fusion. Photos are from my own albums and posts, and video stills are from public Rapid Fusion videos. This is a personal site.</p><div class="footer__contact"><a href="mailto:brianskcheng@gmail.com">brianskcheng@gmail.com</a><a href="https://www.linkedin.com/in/brianskcheng/" target="_blank" rel="noopener">LinkedIn</a><span style="padding-block:6px">Brian Cheng &copy; 2026</span></div></div></footer>
-  <div id="end"></div>
-  <script>
-    // Dark unless someone chooses light
-    (function () {
-      var b = document.getElementById('theme'), root = document.documentElement;
-      function say() { b.setAttribute('aria-label', root.getAttribute('data-theme') === 'light' ? 'Use the dark theme' : 'Use the light theme'); }
-      b.addEventListener('click', function () {
-        var light = root.getAttribute('data-theme') !== 'light';
-        if (light) root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
-        try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
-        say();
-      });
-      say();
-    })();
-  </script>
-</body>
+<body><p>This site has moved to <a href="https://brianskcheng.github.io/brian-cheng-portfolio/">its new address</a>.</p></body>
 </html>
